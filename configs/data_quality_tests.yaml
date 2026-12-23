@@ -1,0 +1,26 @@
+
+database:
+  type: csv
+  data_path: data/corrupted
+
+tests:
+  - name: unique_client_id
+    table: clients
+    column: client_id
+    type: unique
+    severity: ERROR
+
+  - name: required_account_organisation
+    table: accounts
+    column: organisation_id
+    type: not_null
+    severity: ERROR
+
+  - name: holdings_tenant_consistency
+    table: holdings
+    column: organisation_id
+    type: tenant_consistency
+    reference_table: portfolios
+    reference_column: portfolio_id
+    reference_tenant_column: organisation_id
+    severity: ERROR

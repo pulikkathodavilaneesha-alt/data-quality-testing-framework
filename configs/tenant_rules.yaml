@@ -1,0 +1,38 @@
+
+tenant_configuration:
+  tenant_column: organisation_id
+  organisation_table: organisations
+  organisation_primary_key: organisation_id
+
+tenant_tables:
+  advisors:
+    tenant_column: organisation_id
+    primary_key: advisor_id
+
+  clients:
+    tenant_column: organisation_id
+    primary_key: client_id
+
+  accounts:
+    tenant_column: organisation_id
+    primary_key: account_id
+
+  portfolios:
+    tenant_column: organisation_id
+    primary_key: portfolio_id
+
+  holdings:
+    tenant_column: organisation_id
+    primary_key: holding_id
+
+  transactions:
+    tenant_column: organisation_id
+    primary_key: transaction_id
+
+  trades:
+    tenant_column: organisation_id
+    primary_key: trade_id
+
+  fee_schedules:
+    tenant_column: organisation_id
+    primary_key: fee_id

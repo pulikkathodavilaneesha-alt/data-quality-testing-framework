@@ -1,0 +1,4 @@
+security_id,security_name,security_type
+S001,Company A Shares,Equity
+S002,Government Bond,Bond
+S003,Company B Shares,Equity

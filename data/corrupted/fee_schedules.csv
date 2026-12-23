@@ -1,0 +1,5 @@
+fee_id,organisation_id,account_id,fee_percentage
+F001,ORG001,ACC001,1.0
+F002,ORG001,ACC002,1.2
+F003,ORG002,ACC003,0.8
+F004,ORG003,ACC004,1.1

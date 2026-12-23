@@ -1,0 +1,5 @@
+holding_id,organisation_id,portfolio_id,security_id,quantity
+H001,ORG002,P001,S001,100
+H002,ORG001,P002,S002,50
+H003,ORG002,P003,S003,75
+H004,ORG003,P004,S001,120
