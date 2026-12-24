@@ -36,3 +36,40 @@ tenant_tables:
   fee_schedules:
     tenant_column: organisation_id
     primary_key: fee_id
+
+
+tenant_relationships:
+  - source_table: clients
+    source_key: advisor_id
+    reference_table: advisors
+    reference_key: advisor_id
+
+  - source_table: accounts
+    source_key: client_id
+    reference_table: clients
+    reference_key: client_id
+
+  - source_table: fee_schedules
+    source_key: account_id
+    reference_table: accounts
+    reference_key: account_id
+
+  - source_table: portfolios
+    source_key: account_id
+    reference_table: accounts
+    reference_key: account_id
+
+  - source_table: holdings
+    source_key: portfolio_id
+    reference_table: portfolios
+    reference_key: portfolio_id
+
+  - source_table: trades
+    source_key: portfolio_id
+    reference_table: portfolios
+    reference_key: portfolio_id
+
+  - source_table: transactions
+    source_key: account_id
+    reference_table: accounts
+    reference_key: account_id
